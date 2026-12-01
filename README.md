@@ -27,7 +27,7 @@ Overview
 ========
 
 The project is designed to make executing Kafka connect tests easier.  It also has application for any java project that needs to start a Kafka system for verification.
-We produce and maintain [documentation](https://aiven-open.github.io/kafka-testkit) as part of this project.
+We produce and maintain [documentation](https://aiven-open.github.io/kafka-testkit/) as part of this project.
 
 Setup
 ============
